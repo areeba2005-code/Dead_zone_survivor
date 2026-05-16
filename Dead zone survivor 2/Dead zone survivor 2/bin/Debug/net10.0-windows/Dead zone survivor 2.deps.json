@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Dead zone survivor 2/1.0.0": {
+        "runtime": {
+          "Dead zone survivor 2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Dead zone survivor 2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,18 @@
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\ZombieShooter.Form1.resources
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\Dead zone survivor 2.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\Dead zone survivor 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\Dead zone survivor 2.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\Dead zone survivor 2.AssemblyInfo.cs
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\Dead zone survivor 2.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\bin\Debug\net10.0-windows\Dead zone survivor 2.exe
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\bin\Debug\net10.0-windows\Dead zone survivor 2.deps.json
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\bin\Debug\net10.0-windows\Dead zone survivor 2.runtimeconfig.json
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\bin\Debug\net10.0-windows\Dead zone survivor 2.dll
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\bin\Debug\net10.0-windows\Dead zone survivor 2.pdb
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\Dead_zone_survivor_2.Properties.Resources.resources
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\Dead zone survivor 2.dll
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\refint\Dead zone survivor 2.dll
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\Dead zone survivor 2.pdb
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\Dead zone survivor 2.genruntimeconfig.cache
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\ref\Dead zone survivor 2.dll
+C:\Users\hp\Desktop\Dead zone survivor 2\Dead zone survivor 2\obj\Debug\net10.0-windows\Dead_zone_survivor_2.GameOver.resources
